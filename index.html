@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ezy-Innovation | Accounting &amp; Payroll Services for SMEs in Malaysia</title>
+<meta name="description" content="Ezy-Innovation: professional accountants and corporate executives providing monthly, quarterly or yearly accounting, outsourced payroll (EPF, SOCSO, EIS, PCB, Form E & EA) and business solutions for Malaysian SMEs.">
+<meta name="keywords" content="accounting services Malaysia, SME accountant, bookkeeping KL, outsourced payroll Malaysia, Form E, Form EA, EPF SOCSO EIS PCB, SST accounting, tax risk management">
+<meta property="og:title" content="Ezy-Innovation — Accounting & Payroll for SMEs">
+<meta property="og:description" content="Accounting packages, outsourced payroll and business solutions for Malaysian SMEs.">
+<meta property="og:image" content="assets/hero.webp">
+<meta name="theme-color" content="#050505">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AccountingService","name":"Ezy-Innovation","description":"Accounting, payroll and business solutions for small and medium enterprises in Malaysia.","telephone":"+60146551155","areaServed":"Malaysia",
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Accounting Package – Small"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Accounting Package – Medium"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Accounting Package – Advance"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Outsourced Payroll"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Business Solutions: tax risk management, accounting health check, financial assessment"}}]}}
+</script>
+<style>
+:root{--bg:#050505;--bg2:#121212;--card:#f1f3f2;--g:#00d639;--g2:#00b4d8;--text:#f2f2f2;--muted:#a3a3a3;--ink:#0b0b0b;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,90%);margin:0 auto}
+h1,h2,h3,h4{font-family:'Sora',sans-serif;letter-spacing:-.02em;line-height:1.12}
+.grad{background:linear-gradient(90deg,var(--g),#39e6a0 45%,var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;color:#ddd}
+.chip i{width:18px;height:18px;border:1.5px solid var(--g);border-radius:5px;display:grid;place-items:center;font-style:normal;font-size:.6rem;color:var(--g)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:.92rem;transition:transform .25s,background .25s,color .25s}
+.btn-w{background:#fff;color:var(--ink)}.btn-w:hover{background:var(--g);transform:translateY(-2px)}
+.btn-k{background:var(--ink);color:#fff}.btn-k:hover{background:var(--g);color:var(--ink);transform:translateY(-2px)}
+.btn-o{border:1.5px solid rgba(255,255,255,.5)}.btn-o:hover{border-color:var(--g);color:var(--g)}
+section{position:relative}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.s{background:rgba(5,5,5,.86);backdrop-filter:blur(12px);border-color:var(--line)}
+.nav{height:66px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Sora';font-weight:800;font-size:1.25rem;letter-spacing:-.03em}
+.logo span{color:var(--g)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:.88rem;font-weight:500}
+.nav ul a{opacity:.85}.nav ul a:hover{opacity:1;color:var(--g)}
+.nav .r{display:flex;gap:16px;align-items:center;font-size:.88rem}
+.nav .r .btn{padding:8px 18px;border:1.5px solid #fff}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer}
+
+/* hero */
+.hero{padding:140px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;left:30%;top:-30%;width:70vw;height:80vh;background:radial-gradient(closest-side,rgba(0,214,57,.35),transparent 70%);filter:blur(30px);pointer-events:none;animation:pulse 8s ease-in-out infinite}
+@keyframes pulse{50%{transform:translate(-40px,30px) scale(1.08);opacity:.8}}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:800;margin:18px 0 20px}
+.hero p.lead{color:#cfcfcf;font-size:1.08rem;max-width:520px;margin-bottom:30px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.pillbox{position:relative}
+.pillbox .ph{border-radius:28px;overflow:hidden;border:1.5px solid rgba(0,214,57,.5);box-shadow:0 0 80px -20px rgba(0,214,57,.5);aspect-ratio:4/3.2}
+.pillbox .ph img{width:100%;height:100%;object-fit:cover}
+.float{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:14px 16px;box-shadow:0 20px 40px -10px rgba(0,0,0,.6);font-size:.78rem;animation:bob 5s ease-in-out infinite}
+.float b{display:block;font-family:'Sora';font-size:.9rem;margin-bottom:6px}
+.f1{left:-30px;bottom:30px;width:210px}
+.f2{right:-20px;top:-22px;animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.bars{display:flex;align-items:flex-end;gap:6px;height:46px}
+.bars i{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(var(--g),#00a52c);transform-origin:bottom;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+.bars i:nth-child(2){animation-delay:.1s}.bars i:nth-child(3){animation-delay:.2s}.bars i:nth-child(4){animation-delay:.3s}.bars i:nth-child(5){animation-delay:.4s}.bars i:nth-child(6){animation-delay:.5s}
+@keyframes grow{from{transform:scaleY(0)}}
+.tick{display:flex;align-items:center;gap:8px}
+.tick em{width:20px;height:20px;border-radius:50%;background:var(--g);display:grid;place-items:center;font-style:normal;font-size:.7rem;font-weight:800}
+
+/* packages */
+.pk{padding:40px 0 100px}
+.sec-h{max-width:720px;margin:0 auto 46px;text-align:center}
+.sec-h h2{font-size:clamp(1.9rem,3.8vw,2.9rem);margin:10px 0 12px}
+.sec-h p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);color:var(--ink);border-radius:28px;padding:30px 26px;display:flex;flex-direction:column;transition:transform .4s,box-shadow .4s;position:relative}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(0,214,57,.6)}
+.card.pick{outline:3px solid var(--g);outline-offset:4px}
+.card .for{font-size:.78rem;color:#555;font-weight:500}
+.card h3{font-size:1.6rem;margin:6px 0 4px}
+.card h3 span{color:#0aa53c}
+.card .tag{position:absolute;top:22px;right:22px;background:var(--ink);color:var(--g);font-size:.7rem;font-weight:700;padding:5px 10px;border-radius:999px}
+.card ul{list-style:none;margin:18px 0}
+.card li{padding:8px 0 8px 28px;position:relative;font-size:.92rem;border-bottom:1px solid #dfe3e1}
+.card li::before{content:"✓";position:absolute;left:0;top:8px;width:18px;height:18px;border-radius:50%;background:var(--g);color:var(--ink);font-size:.65rem;font-weight:800;display:grid;place-items:center}
+.card .suit{font-size:.82rem;color:#444;background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:20px;flex:1}
+.card .suit b{display:block;font-family:'Sora';font-size:.78rem;margin-bottom:4px}
+.mini{background:#fff;border-radius:14px;padding:12px;margin:14px 0 4px;box-shadow:0 8px 20px -14px rgba(0,0,0,.4)}
+.mini .t{font-family:'Sora';font-size:.78rem;font-weight:700;margin-bottom:8px;display:flex;justify-content:space-between}
+.mini .t small{color:#0aa53c;font-weight:600}
+.rows div{height:8px;border-radius:4px;background:#e6ebe8;margin:6px 0;position:relative;overflow:hidden}
+.rows div::after{content:"";position:absolute;inset:0;width:var(--w);background:linear-gradient(90deg,var(--g),var(--g2));border-radius:4px}
+
+/* quiz */
+.quiz{margin:34px auto 0;max-width:880px;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:26px 28px}
+.quiz h4{font-size:1.15rem;margin-bottom:4px}
+.quiz p.s{color:var(--muted);font-size:.9rem;margin-bottom:16px}
+.qrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.qrow span{font-size:.95rem}
+.tog{display:flex;background:#222;border-radius:999px;padding:3px}
+.tog button{border:0;background:none;color:#bbb;font:600 .82rem 'Inter';padding:8px 16px;border-radius:999px;cursor:pointer}
+.tog button.on{background:var(--g);color:var(--ink)}
+.res{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:rgba(0,214,57,.1);border:1px solid rgba(0,214,57,.4);border-radius:16px;padding:14px 18px}
+.res b{color:var(--g);font-family:'Sora'}
+
+/* services */
+.svc{padding:100px 0;background:var(--bg2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sv{background:var(--bg);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .4s,transform .4s}
+.sv:hover{border-color:var(--g);transform:translateY(-6px)}
+.sv .im{aspect-ratio:16/10;overflow:hidden}
+.sv .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.sv:hover .im img{transform:scale(1.06)}
+.sv .b{padding:24px 24px 28px}
+.sv h3{font-size:1.35rem;margin-bottom:8px}
+.sv p{color:var(--muted);font-size:.94rem}
+.sv ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.sv li{font-size:.76rem;border:1px solid var(--line);padding:5px 10px;border-radius:999px;color:#ddd}
+
+/* payroll */
+.pay{padding:100px 0}
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.pay h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin:10px 0 16px}
+.pay p{color:var(--muted);margin-bottom:22px}
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plist div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.9rem;display:flex;gap:10px;align-items:center;transition:border-color .3s}
+.plist div:hover{border-color:var(--g)}
+.plist div::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g);flex:none;box-shadow:0 0 10px var(--g)}
+.pay .ph{border-radius:28px;overflow:hidden;aspect-ratio:1/1;border:1px solid var(--line)}
+.pay .ph img{width:100%;height:100%;object-fit:cover}
+
+/* stats */
+.stats{padding:90px 0;background:#1a1a1a}
+.stats h2{text-align:center;font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:50px}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.st svg{width:46px;height:46px;margin-bottom:14px}
+.st b{display:block;font-family:'Sora';font-size:1.15rem}
+.st p{color:var(--muted);font-size:.9rem}
+
+/* industries */
+.ind{padding:90px 0;overflow:hidden}
+.mq{display:flex;gap:12px;white-space:nowrap;animation:mq 40s linear infinite;width:max-content;margin-top:10px}
+.mq.rev{animation-direction:reverse;margin-top:12px}
+.mq span{border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-family:'Sora';font-weight:600;font-size:.95rem;color:#ddd}
+.mq span:nth-child(3n){border-color:rgba(0,214,57,.5);color:var(--g)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* why */
+.why{padding:100px 0;background:var(--bg2)}
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.wc{background:var(--bg);border-radius:28px;overflow:hidden;border:1px solid var(--line);transition:transform .4s,border-color .4s}
+.wc:hover{transform:translateY(-6px);border-color:var(--g)}
+.wc .im{aspect-ratio:1/1;overflow:hidden;filter:grayscale(.35);transition:filter .5s}
+.wc:hover .im{filter:none}
+.wc .im img{width:100%;height:100%;object-fit:cover}
+.wc .b{padding:20px}
+.wc h4{font-size:1.1rem;margin-bottom:6px}
+.wc p{color:var(--muted);font-size:.88rem}
+.wide-note{margin-top:18px;background:linear-gradient(90deg,rgba(0,214,57,.14),rgba(0,180,216,.1));border:1px solid rgba(0,214,57,.35);border-radius:22px;padding:20px 24px;display:flex;align-items:center;gap:14px}
+.wide-note b{font-family:'Sora'}
+
+/* faq */
+.faq{padding:100px 0}
+.fgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.fgrid .h{position:sticky;top:100px}
+.fgrid h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin:10px 0 14px}
+.fgrid .h p{color:var(--muted);margin-bottom:22px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;gap:20px;font-weight:600;font-size:1.02rem}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--g);color:var(--g);display:grid;place-items:center;font-style:normal;transition:transform .3s,background .3s}
+details[open] summary i{transform:rotate(45deg);background:var(--g);color:var(--ink)}
+details p{color:var(--muted);padding:0 46px 20px 0}
+summary:hover{color:var(--g)}
+
+/* cta + footer */
+.cta{padding:20px 0 100px}
+.cta .box{border-radius:32px;padding:60px 6%;background:radial-gradient(80% 140% at 100% 0%,rgba(0,214,57,.5),transparent 60%),radial-gradient(60% 120% at 0% 100%,rgba(0,180,216,.35),transparent 60%),#0d0d0d;border:1px solid rgba(0,214,57,.35);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{font-size:clamp(1.9rem,4vw,3rem);max-width:640px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:.85rem}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--g)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(37,211,102,.6)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero-grid,.pay-grid,.fgrid{grid-template-columns:1fr}
+  .fgrid .h{position:static}
+  .cards,.svc-grid{grid-template-columns:1fr 1fr}
+  .wgrid,.sgrid{grid-template-columns:1fr 1fr}
+  .f1{left:10px}.f2{right:10px}
+  .nav ul{position:fixed;inset:66px 0 auto;flex-direction:column;gap:0;background:rgba(5,5,5,.97);display:none;border-bottom:1px solid var(--line)}
+  .nav ul.open{display:flex}.nav ul a{display:block;padding:16px 5%}
+  .burger{display:block}.nav .r .ph{display:none}
+}
+@media (max-width:640px){
+  .cards,.svc-grid,.plist{grid-template-columns:1fr}
+  .hero{padding-top:110px}
+  .f1{width:180px;bottom:-20px}
+  .nav .r .btn{display:none}
+  .cta .box{padding:44px 7%}
+  details p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#" class="logo">Ezy<span>-</span>Innovation</a>
+    <ul id="menu">
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#payroll">Payroll</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="r">
+      <a class="ph" href="https://wa.me/60146551155">☏ 014-655 1155</a>
+      <a class="btn" href="https://wa.me/60146551155?text=Hi%20Ezy-Innovation%2C%20I%27d%20like%20to%20ask%20about%20your%20accounting%20services" target="_blank" rel="noopener">Contact us</a>
+      <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="chip rv"><i>✓</i>Accounting &amp; payroll for Malaysian SMEs</div>
+      <h1 class="rv"><span class="grad">Ezy</span> accounting,<br>for every stage of business</h1>
+      <p class="lead rv">Professional accountants and corporate executives handling your books, payroll and compliance: monthly, quarterly or yearly, shaped around how your business runs.</p>
+      <div class="ctas rv">
+        <a class="btn btn-w" href="#packages">Find your package →</a>
+        <a class="btn btn-o" href="https://wa.me/60146551155?text=Hi%20Ezy-Innovation%2C%20I%27d%20like%20a%20free%20consultation" target="_blank" rel="noopener">Free consultation</a>
+      </div>
+    </div>
+    <div class="pillbox rv">
+      <div class="ph"><img src="assets/hero.webp" alt="Accountant reviewing financial statements with a calculator"></div>
+      <div class="float f1" aria-hidden="true"><b>Monthly reports</b><div class="bars"><i style="height:40%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:66%"></i><i style="height:92%"></i></div></div>
+      <div class="float f2" aria-hidden="true"><div class="tick"><em>✓</em><b style="margin:0">Payroll submitted</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pk" id="packages">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="chip rv"><i>✓</i>Accounting packages</div>
+      <h2 class="rv">Choose the package that <span class="grad">fits your stage</span></h2>
+      <p class="rv">All packages include financial reports and a quarterly face-to-face meeting. Pricing depends on your transactions. WhatsApp us for a quote.</p>
+    </div>
+    <div class="cards">
+      <div class="card rv" data-pk="Small">
+        <div class="for">For new &amp; young businesses</div>
+        <h3>Small</h3>
+        <div class="mini" aria-hidden="true"><div class="t">Financial reports <small>3</small></div><div class="rows"><div style="--w:72%"></div><div style="--w:55%"></div><div style="--w:38%"></div></div></div>
+        <ul><li>Balance sheet</li><li>Income statement</li><li>Bank reconciliation</li><li>Quarterly face-to-face meeting</li></ul>
+        <div class="suit"><b>Suitable for</b>New or young businesses, businesses not registered for SST, and straightforward bookkeeping needs.</div>
+        <a class="btn btn-k" href="https://wa.me/60146551155?text=Hi%2C%20I%27m%20interested%20in%20the%20Small%20accounting%20package" target="_blank" rel="noopener">Get a quote →</a>
+      </div>
+      <div class="card rv" data-pk="Medium">
+        <span class="tag">Popular</span>
+        <div class="for">For established businesses</div>
+        <h3>Medium</h3>
+        <div class="mini" aria-hidden="true"><div class="t">Financial reports <small>5</small></div><div class="rows"><div style="--w:82%"></div><div style="--w:64%"></div><div style="--w:50%"></div><div style="--w:70%"></div><div style="--w:44%"></div></div></div>
+        <ul><li>Balance sheet</li><li>Income statement</li><li>Bank reconciliation</li><li>Trade receivable ageing</li><li>Trade payable ageing</li><li>Quarterly face-to-face meeting</li></ul>
+        <div class="suit"><b>Suitable for</b>SST-registered businesses that need a monthly service, have more complex accounting, or want to understand their financial information.</div>
+        <a class="btn btn-k" href="https://wa.me/60146551155?text=Hi%2C%20I%27m%20interested%20in%20the%20Medium%20accounting%20package" target="_blank" rel="noopener">Get a quote →</a>
+      </div>
+      <div class="card rv" data-pk="Advance">
+        <div class="for">For growing businesses</div>
+        <h3>Advance</h3>
+        <div class="mini" aria-hidden="true"><div class="t">Financial reports <small>5</small></div><div class="rows"><div style="--w:90%"></div><div style="--w:76%"></div><div style="--w:62%"></div><div style="--w:84%"></div><div style="--w:58%"></div></div></div>
+        <ul><li>Balance sheet</li><li>Income statement</li><li>Bank reconciliation</li><li>Trade receivable ageing</li><li>Trade payable ageing</li><li>Quarterly face-to-face meeting</li></ul>
+        <div class="suit"><b>Suitable for</b>Established, growing SST-registered businesses with complex accounting that want to manage their finances proactively.</div>
+        <a class="btn btn-k" href="https://wa.me/60146551155?text=Hi%2C%20I%27m%20interested%20in%20the%20Advance%20accounting%20package" target="_blank" rel="noopener">Get a quote →</a>
+      </div>
+    </div>
+
+    <div class="quiz rv" id="quiz">
+      <h4>Not sure which one? Answer 3 quick questions.</h4>
+      <p class="s">We'll point you to a starting package. We'll confirm the best fit when we talk.</p>
+      <div class="qrow"><span>Is your business registered for SST?</span><div class="tog" data-q="sst"><button data-v="1">Yes</button><button data-v="0" class="on">No</button></div></div>
+      <div class="qrow"><span>Do you need a monthly accounting service?</span><div class="tog" data-q="mon"><button data-v="1">Yes</button><button data-v="0" class="on">No</button></div></div>
+      <div class="qrow"><span>Are you growing and want to manage finances proactively?</span><div class="tog" data-q="grow"><button data-v="1">Yes</button><button data-v="0" class="on">No</button></div></div>
+      <div class="res"><div>Suggested starting point: <b id="rec">Small</b></div><a class="btn btn-w" id="recbtn" href="#" target="_blank" rel="noopener">Ask about this package →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="sec-h">
+      <div class="chip rv"><i>✓</i>Our services</div>
+      <h2 class="rv">Everything behind your numbers</h2>
+      <p class="rv">We work with companies of all sizes across many industries.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="sv rv"><div class="im"><img src="assets/accounting.webp" alt="Accountant working on bookkeeping at a desk" loading="lazy"></div><div class="b"><h3>Accounting</h3><p>Monthly, quarterly or yearly accounting services, customised to your business needs.</p><ul><li>Bookkeeping</li><li>Financial reports</li><li>Bank reconciliation</li></ul></div></div>
+      <div class="sv rv"><div class="im"><img src="assets/payroll.webp" alt="Salary and employee folders with a calculator" loading="lazy"></div><div class="b"><h3>Payroll</h3><p>Outsourced HR payroll: a cost-effective option for SMEs that are expanding or restructuring.</p><ul><li>Monthly payroll</li><li>EPF · SOCSO · EIS</li><li>PCB / MTD</li></ul></div></div>
+      <div class="sv rv"><div class="im"><img src="assets/solution.webp" alt="Business solution concept" loading="lazy"></div><div class="b"><h3>Business Solutions</h3><p>Value-added services to strengthen your business and reduce risk.</p><ul><li>Tax risk management</li><li>Accounting health check</li><li>Financial assessment</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pay" id="payroll">
+  <div class="wrap pay-grid">
+    <div>
+      <div class="chip rv"><i>✓</i>Payroll package</div>
+      <h2 class="rv">Payroll and statutory filings, <span class="grad">handled</span></h2>
+      <p class="rv">From your first employee to a growing team, we set up the accounts and keep payroll and submissions on schedule.</p>
+      <div class="plist rv">
+        <div>Monthly payroll</div><div>Monthly salary payment services</div>
+        <div>Filing &amp; submission of Form E</div><div>Preparation of Form EA</div>
+        <div>EPF account application</div><div>SOCSO account application</div>
+        <div>EIS account application</div><div>Online PCB / MTD account application</div>
+      </div>
+      <p style="margin-top:24px" class="rv"><a class="btn btn-w" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20your%20payroll%20package" target="_blank" rel="noopener">Ask about payroll →</a></p>
+    </div>
+    <div class="ph rv"><img src="assets/driven.webp" alt="Team reviewing payroll documents" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <h2 class="rv">Why SMEs <span class="grad">work with us</span></h2>
+    <div class="sgrid">
+      <div class="st rv"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16" fill="#00d639"/><path d="M17 24l5 5 9-10" stroke="#050505" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>10+ years</b><p>of experience in accounting and corporate services</p></div>
+      <div class="st rv"><svg viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="28" rx="5" fill="#00d639"/><path d="M15 30v-6M22 30V18M29 30v-9M36 30v-4" stroke="#050505" stroke-width="3.5" stroke-linecap="round"/></svg><b>3 packages</b><p>Small, Medium and Advance, from startup to growth</p></div>
+      <div class="st rv"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16" fill="#00d639"/><path d="M8 24h32M24 8c6 6 6 26 0 32M24 8c-6 6-6 26 0 32" stroke="#050505" stroke-width="3" fill="none"/></svg><b>13 industries</b><p>served regularly, from retail to manufacturing</p></div>
+      <div class="st rv"><svg viewBox="0 0 48 48"><path d="M10 26a14 14 0 0128 0v8a4 4 0 01-4 4h-2V26h6M10 26v8a4 4 0 004 4h2V26h-6" fill="#00d639"/></svg><b>Face-to-face</b><p>quarterly meetings to walk through your numbers</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ind">
+  <div class="wrap"><div class="sec-h" style="margin-bottom:24px"><div class="chip rv"><i>✓</i>Industries we serve</div><h2 class="rv">Built for many industries</h2></div></div>
+  <div class="mq" aria-hidden="true"><span>Shared Service Centres</span><span>Trading</span><span>Service Providers</span><span>Engineering</span><span>Manufacturing</span><span>Finance</span><span>Construction</span><span>Shared Service Centres</span><span>Trading</span><span>Service Providers</span><span>Engineering</span><span>Manufacturing</span><span>Finance</span><span>Construction</span></div>
+  <div class="mq rev" aria-hidden="true"><span>Pharmaceutical</span><span>Property</span><span>Retail</span><span>Technology</span><span>Healthcare</span><span>Hospitality</span><span>Pharmaceutical</span><span>Property</span><span>Retail</span><span>Technology</span><span>Healthcare</span><span>Hospitality</span></div>
+  <p class="wrap" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Industries: Shared Service Centres, Trading, Service Providers, Engineering, Manufacturing, Finance, Construction, Pharmaceutical, Property, Retail, Technology, Healthcare, Hospitality.</p>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="sec-h"><div class="chip rv"><i>✓</i>Why choose us</div><h2 class="rv">Accounting that feels <span class="grad">ezy</span></h2></div>
+    <div class="wgrid">
+      <div class="wc rv"><div class="im"><img src="assets/tailored.webp" alt="Team discussing a tailored plan" loading="lazy"></div><div class="b"><h4>Tailored solutions</h4><p>Services shaped around your specific needs.</p></div></div>
+      <div class="wc rv"><div class="im"><img src="assets/team.webp" alt="Experienced team celebrating" loading="lazy"></div><div class="b"><h4>Experienced team</h4><p>10+ years in the industry, with practical solutions.</p></div></div>
+      <div class="wc rv"><div class="im"><img src="assets/driven.webp" alt="Team working through client challenges" loading="lazy"></div><div class="b"><h4>Solutions driven</h4><p>Trained to solve challenges and recommend better ways forward.</p></div></div>
+      <div class="wc rv"><div class="im"><img src="assets/peace.webp" alt="Professional holding a red heart" loading="lazy"></div><div class="b"><h4>Complete peace of mind</h4><p>Monthly, quarterly or yearly service, customised to you.</p></div></div>
+    </div>
+    <div class="wide-note rv"><span style="font-size:1.4rem">⚡</span><div><b>Responsive team.</b> <span style="color:#ccc">Timely, interactive support whenever you have a question.</span></div></div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap fgrid">
+    <div class="h">
+      <div class="chip rv"><i>✓</i>FAQ</div>
+      <h2 class="rv">Frequently asked <span class="grad">questions</span></h2>
+      <p class="rv">Can't find your answer? Ask us on WhatsApp and we'll reply as soon as possible.</p>
+      <a class="btn btn-w rv" href="https://wa.me/60146551155?text=Hi%20Ezy-Innovation%2C%20I%20have%20a%20question" target="_blank" rel="noopener">Ask a question →</a>
+    </div>
+    <div id="faqlist"></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="box rv">
+      <h2>Spend less time on paperwork and more on <span class="grad">growing your business</span>.</h2>
+      <a class="btn btn-w" href="https://wa.me/60146551155?text=Hi%20Ezy-Innovation%2C%20I%27d%20like%20a%20free%20consultation" target="_blank" rel="noopener">Book a free consultation →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b style="color:#fff;font-family:Sora">Ezy-Innovation</b> · Professional Accountants &amp; Corporate Executives</div>
+    <div><a href="https://wa.me/60146551155">WhatsApp 014-655 1155</a> · Website by <a href="https://midzone.lifestyle/" target="_blank" rel="noopener" style="color:var(--g)">Midzone Lifestyle</a></div>
+  </div>
+  <div class="wrap" style="margin-top:12px;font-size:.75rem;opacity:.7">© <span id="yr">2026</span> Ezy-Innovation. Information on this page is general in nature and is not tax or legal advice.</div>
+</footer>
+
+<a class="wa" href="https://wa.me/60146551155?text=Hi%20Ezy-Innovation%2C%20I%27d%20like%20to%20ask%20about%20accounting%20services" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+const FAQ=[
+ ['What is included in each accounting package?','All packages include a balance sheet, income statement, bank reconciliation and a quarterly face-to-face meeting. Medium and Advance also include trade receivable ageing and trade payable ageing reports.'],
+ ['Which package is right for my business?','Small suits new or young businesses that are not SST-registered with straightforward bookkeeping. Medium suits established, SST-registered businesses that need a monthly service. Advance suits growing businesses with complex accounting that want to manage their finances proactively. Use the 3-question guide above, or WhatsApp us and we will recommend one.'],
+ ['How much do your services cost?','Fees depend on your number of transactions, how often you need the service (monthly, quarterly or yearly) and which reports you need. WhatsApp us with a short description of your business for a quote.'],
+ ['Can I choose monthly, quarterly or yearly service?','Yes. Our accounting services can be provided monthly, quarterly or yearly, and customised to your business needs.'],
+ ['What does the payroll package cover?','Monthly payroll, monthly salary payment services, filing and submission of Form E, preparation of Form EA, and EPF, SOCSO, EIS and online PCB/MTD account applications.'],
+ ['I just hired my first employee. Can you help register EPF, SOCSO and EIS?','Yes. Our payroll package includes EPF, SOCSO, EIS and online PCB/MTD account applications, so you can get set up correctly from the start.'],
+ ['What are your business solutions?','Value-added services including tax risk management, an accounting health check and financial assessment, to help you spot risks early and make better decisions.'],
+ ['Which industries do you work with?','We regularly serve shared service centres, trading, service providers, engineering, manufacturing, finance, construction, pharmaceutical, property, retail, technology, healthcare and hospitality businesses.'],
+ ['Can I switch to you from my current accountant?','Yes. Talk to us about your current records and timeline, and we will advise on the handover and what documents we need.'],
+ ['What documents do I need to get started?','Usually your company registration details, bank statements, sales and purchase invoices, and receipts for expenses. We will give you a simple checklist when we start.'],
+ ['How do I get started?','WhatsApp us at 014-655 1155 with a short description of your business. We will arrange a free consultation and recommend the right package.']
+];
+document.getElementById('faqlist').innerHTML=FAQ.map(([q,a])=>`<details class="rv"><summary>${q}<i>+</i></summary><p>${a}</p></details>`).join('');
+const ld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":FAQ.map(([q,a])=>({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}}))};
+const sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);
+// quiz
+const st={sst:0,mon:0,grow:0};
+function rec(){let p='Small';if(st.sst||st.mon)p='Medium';if((st.sst||st.mon)&&st.grow)p='Advance';
+  document.getElementById('rec').textContent=p;
+  document.getElementById('recbtn').href='https://wa.me/60146551155?text='+encodeURIComponent(`Hi Ezy-Innovation, I'm interested in the ${p} accounting package.`);
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('pick',c.dataset.pk===p))}
+document.querySelectorAll('.tog').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  t.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));st[t.dataset.q]=+b.dataset.v;rec()}));
+rec();
+const hd=document.getElementById('hd'),menu=document.getElementById('menu');
+addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>20),{passive:true});
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  const sib=[...e.target.parentElement.children].filter(c=>c.classList.contains('rv'));
+  e.target.style.transitionDelay=(Math.max(sib.indexOf(e.target),0)%4)*.08+'s';e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
