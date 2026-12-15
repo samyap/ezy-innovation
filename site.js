@@ -1,6 +1,6 @@
 /* Ezy-Innovation: languages, packages guide, FAQ and scroll effects (uses fx-kit.js). */
 const { FX, $, $$ } = MZFX;
-const WA = '60146551155';
+const WA = '601137500551';
 const L3 = (en, ms, zh) => ({ en, ms, zh });
 
 // Bahasa Melayu and 中文 for every element marked data-k (English stays in the HTML)
@@ -83,7 +83,7 @@ const FAQ = [
   [L3('What documents do I need to get started?', 'Dokumen apa yang saya perlukan untuk bermula?', '开始需要哪些文件？'),
    L3('Usually your company registration details, bank statements, sales and purchase invoices, and receipts for expenses. We will give you a simple checklist when we start.', 'Biasanya butiran pendaftaran syarikat, penyata bank, invois jualan dan belian, serta resit perbelanjaan. Kami akan beri senarai semak ringkas semasa bermula.', '通常是公司注册资料、银行月结单、销售与采购发票，以及开支收据。开始时我们会给你一份简单清单。')],
   [L3('How do I get started?', 'Bagaimana untuk bermula?', '怎样开始？'),
-   L3('WhatsApp us at 014-655 1155 with a short description of your business. We will arrange a free consultation and recommend the right package.', 'WhatsApp kami di 014-655 1155 dengan penerangan ringkas perniagaan anda. Kami akan atur konsultasi percuma dan cadangkan pakej yang sesuai.', 'WhatsApp 014-655 1155 简单介绍你的生意，我们会安排免费咨询并推荐合适的配套。')],
+   L3('WhatsApp us at 011-3750 0551 with a short description of your business. We will arrange a free consultation and recommend the right package.', 'WhatsApp kami di 011-3750 0551 dengan penerangan ringkas perniagaan anda. Kami akan atur konsultasi percuma dan cadangkan pakej yang sesuai.', 'WhatsApp 011-3750 0551 简单介绍你的生意，我们会安排免费咨询并推荐合适的配套。')],
 ];
 const wa = t => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
