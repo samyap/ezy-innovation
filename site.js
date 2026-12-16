@@ -47,6 +47,8 @@ const K = {
   w6: ['Pasukan yang responsif.', '回复迅速的团队。'], w6d: ['Sokongan yang pantas dan interaktif bila-bila anda ada soalan.', '有问题随时问，及时互动支援。'],
   fq1: ['Soalan lazim', '常见问题'], fq2: ['Tak jumpa jawapan? Tanya kami di WhatsApp dan kami akan balas secepat mungkin.', '找不到答案？在 WhatsApp 问我们，我们会尽快回复。'], fq3: ['Tanya soalan', '提问'],
   ct1: ['Kurangkan masa dengan kertas kerja, lebihkan masa membesarkan perniagaan.', '少花时间在文书上，多花时间发展生意。'], ct2: ['Tempah konsultasi percuma', '预约免费咨询'],
+  inp: ['Dari perdagangan dan runcit hingga kejuruteraan dan penjagaan kesihatan, kami faham cara akaun industri anda disimpan.', '从贸易、零售到工程与医疗保健，我们熟悉你所在行业的账目做法。'],
+  whp: ['Angka yang jelas, tepat pada masanya, oleh pasukan yang meluangkan masa memahami perniagaan anda.', '数字清楚、准时交付，由真正了解你生意的团队负责。'],
   ft1: ['Akauntan profesional dan eksekutif korporat', '专业会计师与企业秘书'], ft2: ['Laman web oleh', '网站制作：'], ft3: ['Maklumat di halaman ini adalah umum dan bukan nasihat cukai atau undang-undang.', '本页资料仅供一般参考，并非税务或法律意见。'],
 };
 $$('[data-k]').forEach(el => { const v = K[el.dataset.k]; if (!el.hasAttribute('data-en')) el.setAttribute('data-en', el.innerHTML); if (v) { el.setAttribute('data-ms', v[0]); el.setAttribute('data-zh', v[1]); } });
@@ -94,9 +96,7 @@ let pick = 'Small';
 const I = MZFX.i18n({ key: 'ezyLang', onRender: () => {
   const t = o => sw(I.t(o));
   $('#faqlist').innerHTML = FAQ.map(([q, a]) => `<details><summary>${esc(t(q))}<i>+</i></summary><p>${esc(t(a))}</p></details>`).join('');
-  const row = list => list.concat(list).map(x => `<span>${esc(t(x))}</span>`).join('');
-  $('#mq1').innerHTML = row(IND.slice(0, 7)); $('#mq2').innerHTML = row(IND.slice(7));
-  $('#indText').textContent = IND.map(t).join(', ');
+  $('#indlist').innerHTML = IND.map((x, i) => `<li><small>${String(i + 1).padStart(2, '0')}</small>${esc(t(x))}</li>`).join('');
   $$('.wa-link').forEach(a => a.href = wa(t(MSG[a.dataset.msg || 'hello'])));
   $$('.pk-link').forEach(a => a.href = wa(t(MSG.pk).replace('{p}', t(PK[a.dataset.p]))));
   rec();
@@ -111,80 +111,39 @@ function rec() {
 $$('.tog').forEach(t => t.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
   t.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); st[t.dataset.q] = +b.dataset.v; rec(); }));
 
-let ctx = null, ticks = null;
+let ctx = null;
 function initFX() {
   if (ctx) ctx.revert();
   if (!FX) return;
   const zh = I.lang === 'zh';
   ctx = gsap.context(() => {
-    const mm = gsap.matchMedia();
-    // load: headline sets word by word, the photo and slips settle in
-    MZFX.kinetic('#heroH', { stagger: zh ? .045 : .07, delay: .15 });
-    gsap.from('.hero .note, .hero .lead, .hero .ctas', { y: 20, opacity: 0, duration: .9, stagger: .1, ease: 'power3.out', delay: .5 });
-    gsap.from('#frame', { y: 60, opacity: 0, rotate: 2, duration: 1.2, ease: 'expo.out', delay: .25 });
-    gsap.from('.slip', { scale: 0, opacity: 0, duration: .7, stagger: .12, ease: 'back.out(2)', delay: .9 });
+    // one orchestrated opening: headline rises line by line, the brass rule draws, the photo unveils, the payroll slip settles
+    const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
+    tl.from('#heroH .wi', { yPercent: 110, duration: 1.4, stagger: zh ? .03 : .06 }, .1)
+      .from('#rule', { scaleX: 0, duration: 1.6, ease: 'power3.inOut' }, .55)
+      .from('.hero .lead, .hero .ctas', { opacity: 0, y: 14, duration: 1.2, stagger: .1 }, .9)
+      .fromTo('#frame', { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: 1.6, ease: 'power4.inOut' }, .2)
+      .from('#frame img', { scale: 1.18, duration: 2.2 }, .2)
+      .from('#slip', { opacity: 0, y: 24, duration: 1.1 }, 1.3);
+    // the photo eases back slightly as the page scrolls
+    gsap.to('#frame img', { scale: 1.06, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
 
-    // hero pinned: slips drift (parallax), copy lifts, zoom through the photo, a red stamp ring opens onto the navy page
-    const tl = gsap.timeline({ scrollTrigger: { trigger: '#hero', start: 'top top', end: '+=150%', scrub: .8, pin: true } });
-    $$('.slip').forEach(s => tl.to(s, { y: -innerHeight * .45 * +s.dataset.speed, x: 70 * +s.dataset.speed, rotate: 12 * +s.dataset.speed, opacity: 0, ease: 'none', duration: .45 }, 0));
-    tl.to('.hero-copy', { y: -110, opacity: 0, ease: 'power1.in', duration: .3 }, 0)
-      .to('#frame', { scale: innerWidth > 900 ? 2.8 : 2.2, xPercent: innerWidth > 900 ? -25 : 0, ease: 'power2.in', duration: .6 }, .05)
-      .fromTo('#ring', { opacity: 0, width: 10, height: 10 }, { opacity: 1, width: Math.hypot(innerWidth, innerHeight) * 2.2, height: Math.hypot(innerWidth, innerHeight) * 2.2, ease: 'power2.inOut', duration: .45 }, .5)
-      .fromTo('#stamp', { clipPath: 'circle(0% at 50% 55%)' }, { clipPath: 'circle(150% at 50% 55%)', ease: 'power2.inOut', duration: .45 }, .5)
-      .from('#stampH .wi', { yPercent: 120, stagger: zh ? .015 : .03, duration: .25, ease: 'power3.out' }, .74)
-      .from('#stamp p', { opacity: 0, y: 16, duration: .15 }, .88);
+    // figures count up once
+    $$('.cnt').forEach(c => { const o = { v: 0 }; gsap.to(o, { v: +c.dataset.to, duration: 1.8, ease: 'power2.out', onUpdate: () => c.textContent = Math.round(o.v), scrollTrigger: { trigger: '#figs', start: 'top 80%', once: true } }); });
 
-    // packages: cards pop in, report bars fill with the scroll
-    gsap.from('.card', { scale: .82, y: 40, opacity: 0, rotate: i => (i - 1) * 2.5, stagger: .12, duration: .8, ease: 'back.out(1.6)', scrollTrigger: { trigger: '#cards', start: 'top 82%' } });
-    $$('.mini .rows div').forEach(d => gsap.fromTo(d, { '--f': 0 }, { '--f': 1, ease: 'none', scrollTrigger: { trigger: d, start: 'top 92%', end: 'top 55%', scrub: .5 } }));
-    gsap.from('#quiz', { y: 50, opacity: 0, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '#quiz', start: 'top 85%' } });
-    MZFX.reveals('.head');
-
-    // services: vertical scroll moves the row sideways; photos zoom gently, cards pop in
-    const track = $('#strack'), hs = MZFX.horizontal('#swrap', track);
-    gsap.to('#sbar', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '#swrap', start: () => 'top ' + MZFX.hb() + 'px', end: () => '+=' + Math.max(0, track.scrollWidth - innerWidth), scrub: true, invalidateOnRefresh: true } });
-    $$('.sv').forEach(c => {
-      gsap.from(c, { scale: .85, opacity: 0, rotate: 2, duration: .7, ease: 'back.out(1.5)', scrollTrigger: { trigger: c, containerAnimation: hs, start: 'left 92%', toggleActions: 'play none none reverse' } });
-      gsap.fromTo(c.querySelector('img'), { scale: 1.3 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: c, containerAnimation: hs, start: 'left right', end: 'right left', scrub: true } });
-    });
-
-    // payroll: pinned on desktop; the red pencil ticks one item after another
+    // payroll: the brass ticks follow the reader down the list
     const items = $$('.pi'), mark = k => { items.forEach((x, i) => x.classList.toggle('done', i < k)); $('#pcount').textContent = k; };
-    mm.add('(min-width: 901px)', () => {
-      ScrollTrigger.create({ trigger: '#payPin', start: () => 'center ' + (innerHeight / 2 + MZFX.hb() / 2) + 'px', end: '+=110%', pin: true, anticipatePin: 1, scrub: true,
-        onUpdate: self => mark(Math.min(8, Math.floor(self.progress * 9))) });
-      gsap.fromTo('#payPh img', { yPercent: -12 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '#payroll', start: 'top bottom', end: 'bottom top', scrub: true } });
-    });
-    mm.add('(max-width: 900px)', () => {
-      ScrollTrigger.create({ trigger: '#plist', start: 'top 75%', end: 'bottom 45%', scrub: true, onUpdate: self => mark(Math.min(8, Math.round(self.progress * 8))) });
-    });
+    let best = 0; mark(0);                                                    // ticks stay once made, like a checked list
+    ScrollTrigger.create({ trigger: '#plist', start: 'top 78%', end: 'bottom 55%', onUpdate: self => { const k = Math.min(8, Math.round(self.progress * 8)); if (k > best) mark(best = k); } });
 
-    // figures count up with the scroll
-    $$('.cnt').forEach(c => { const o = { v: 0 }; gsap.to(o, { v: +c.dataset.to, ease: 'none', onUpdate: () => c.textContent = Math.round(o.v),
-      scrollTrigger: { trigger: c.closest('.lr'), start: 'top 90%', end: 'top 55%', scrub: .4 } }); });
-    gsap.from('.lr', { x: -40, opacity: 0, stagger: .1, duration: .7, ease: 'power3.out', scrollTrigger: { trigger: '.ledger', start: 'top 80%' } });
-
-    // industries: rows slide opposite ways
-    gsap.fromTo('#mq1', { xPercent: 0 }, { xPercent: -30, ease: 'none', scrollTrigger: { trigger: '#ind', start: 'top bottom', end: 'bottom top', scrub: true } });
-    gsap.fromTo('#mq2', { xPercent: -30 }, { xPercent: 0, ease: 'none', scrollTrigger: { trigger: '#ind', start: 'top bottom', end: 'bottom top', scrub: true } });
-
-    // why: cards pop in, photos drift inside their frames
-    gsap.from('.wc', { scale: .8, opacity: 0, stagger: .09, duration: .7, ease: 'back.out(1.7)', scrollTrigger: { trigger: '#wgrid', start: 'top 85%' } });
-    $$('.wc img').forEach(im => gsap.fromTo(im, { yPercent: -14 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: im.closest('.wc'), start: 'top bottom', end: 'bottom top', scrub: true } }));
-
-    // CTA: ink wave, kinetic headline, ticks scatter
-    MZFX.liquid($('#wavePath'), '#cta', { h: 100, waves: 2.5, amp: 34 });
-    MZFX.kinetic('#ctaH', { trigger: '#cta', start: 'top 70%', stagger: zh ? .03 : .06 });
-    ScrollTrigger.create({ trigger: '#cta', start: 'top 60%', once: true, onEnter: () => ticks && ticks.burst(50) });
+    // closing headline sets line by line
+    MZFX.kinetic('#ctaH', { trigger: '#cta', start: 'top 72%', stagger: zh ? .025 : .05, rotate: 0, duration: 1.3 });
   });
   ScrollTrigger.refresh();
 }
 
 I.render();
-if (!FX) { $('#hdr').classList.add('solid'); $('#wavePath').setAttribute('d', MZFX.wavePath(1, 100)); $('#pcount').textContent = 8; $$('.cnt').forEach(c => c.textContent = c.dataset.to); }
-MZFX.blob($('#blobPath'), { r: 72, amp: 12, speed: .008 });
-MZFX.particles($('#receipts'), { shape: 'rect', colors: ['#ffffff', '#f7f3e3', '#dfe7e1'], count: innerWidth < 640 ? 10 : 20, dir: 'down', size: [7, 13], speed: .45, alpha: .95 });
-ticks = MZFX.particles($('#ticks'), { shape: 'spark', colors: ['#c2413a', '#f3dc5b', '#eef1ea'], count: 0, size: [3, 6], burstFrom: [.5, 1] });
+if (!FX) $('#hdr').classList.add('solid');
 $('#yr').textContent = new Date().getFullYear();
 $('#burger').onclick = () => $('#menu').classList.toggle('open');
 $$('#menu a').forEach(a => a.addEventListener('click', () => $('#menu').classList.remove('open')));
